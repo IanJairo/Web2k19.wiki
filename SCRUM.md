@@ -2,7 +2,7 @@
 
 
 * Comum a todos: 
-    1.  Modelagem do database DB: MySql (RELACIONAL)
+    1.  Modelagem do database DB: MongoDB (NÃO-RELACIONAL)
 
 * João Mário: 
     1. 	Aperfeiçoar protótipo com as novas informações inclusas
